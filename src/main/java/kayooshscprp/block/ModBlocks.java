@@ -16,6 +16,9 @@ public class ModBlocks {
     public static final Block SECTOR1_WALL = registerBlock("sector1_wall",
             new Block(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(5.0f, 6.0f).requiresTool()));
 
+    public static final Block SECTOR1_WALL_BOTTOM = registerBlock("sector1_wall_bottom",
+            new Block(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(5.0f, 6.0f).requiresTool()));
+
     private static Block registerBlock(String name, Block block) {
         registerBlockItem(name, block);
         return Registry.register(Registries.BLOCK, SCPRPKayooshSMod.id(name), block);
@@ -31,6 +34,7 @@ public class ModBlocks {
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
             entries.add(SECTOR1_WALL);
+            entries.add(SECTOR1_WALL_BOTTOM);
         });
     }
 }
