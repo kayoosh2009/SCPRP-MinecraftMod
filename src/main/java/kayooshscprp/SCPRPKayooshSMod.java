@@ -3,7 +3,6 @@ package kayooshscprp;
 import net.fabricmc.api.ModInitializer;
 
 import kayooshscprp.block.ModBlocks;
-import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.util.Identifier;
 
