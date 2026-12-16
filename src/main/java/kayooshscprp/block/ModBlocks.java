@@ -5,7 +5,6 @@ import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
 import net.minecraft.block.Block;
 import net.minecraft.block.Blocks;
-import net.minecraft.block.ScaffoldingBlock;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemGroups;
@@ -30,7 +29,7 @@ public class ModBlocks {
     public static void registerModBlocks(){
         SCPRPKayooshSMod.LOGGER.info("Registering mod blocks for " + SCPRPKayooshSMod.MOD_ID);
 
-        ItemGroupEvents.modifyEntriesEvent((ItemGroups.BUILDING_BLOCKS).register(entries -> {
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
             entries.add(SECTOR1_WALL);
         });
     }
