@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "scprp-kayooshs-mod:sector1_wall"
+    "scprp-kayooshs-mod:sector1_wall",
+    "scprp-kayooshs-mod:sector1_wall_bottom"
   ]
 }
