@@ -3,7 +3,8 @@
 	"package": "kayooshscprp.client.mixin",
 	"compatibilityLevel": "JAVA_17",
 	"client": [
-		"ExampleClientMixin"
+		"ExampleClientMixin",
+		"InGameHudMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
