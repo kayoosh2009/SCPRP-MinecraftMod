@@ -22,7 +22,7 @@ public class ModBlocks {
     public static final Block SECTOR1_FLOOR_TILE = registerBlock("sector1_floor_tile",
             new Block(FabricBlockSettings.copyOf(Blocks.STONE).strength(3.0f, 6.0f).requiresTool()));
 
-    public static final Block FACTILITY_LAMP = registerBlock("factility_lamp",
+    public static final Block FACILITY_LAMP = registerBlock("facility_lamp",
             new Block(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15)));
 
     private static Block registerBlock(String name, Block block) {
@@ -42,7 +42,7 @@ public class ModBlocks {
             entries.add(SECTOR1_WALL);
             entries.add(SECTOR1_WALL_BOTTOM);
             entries.add(SECTOR1_FLOOR_TILE);
-            entries.add(FACTILITY_LAMP);
+            entries.add(FACILITY_LAMP);
         });
     }
 }
