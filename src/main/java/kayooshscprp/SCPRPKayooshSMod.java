@@ -1,8 +1,10 @@
 package kayooshscprp;
 
+import kayooshscprp.item.ModItemGroups;
 import net.fabricmc.api.ModInitializer;
 
 import kayooshscprp.block.ModBlocks;
+import kayooshscprp.item.ModItemGroups;
 
 import net.minecraft.util.Identifier;
 
@@ -20,6 +22,7 @@ public class SCPRPKayooshSMod implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModBlocks.registerModBlocks();
+		ModItemGroups.registerItemGroups();
 
 		LOGGER.info("Hello Fabric world!");
 	}
