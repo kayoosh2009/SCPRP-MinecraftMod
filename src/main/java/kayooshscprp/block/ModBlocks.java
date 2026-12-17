@@ -23,19 +23,19 @@ public class ModBlocks {
             new Block(FabricBlockSettings.copyOf(Blocks.STONE).strength(3.0f, 6.0f).requiresTool()));
 
     public static final Block FACILITY_LAMP = registerBlock("facility_lamp",
-            new Block(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15).nonOpaque()));
+            new RotatableBlock(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15).nonOpaque()));
 
     public static final Block FACTILITY_LAMP_RIGHT = registerBlock("facility_lamp_right",
-            new Block(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15).nonOpaque()));
+            new RotatableBlock(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15).nonOpaque()));
 
     public static final Block FACTILITY_LAMP_LEFT = registerBlock("facility_lamp_left",
-            new Block(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15).nonOpaque()));
+            new RotatableBlock(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15).nonOpaque()));
 
     public static final Block FACTILITY_LAMP_END_left = registerBlock("facility_lamp_end_left",
-            new Block(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(5.0f, 6.0f).requiresTool()));
+            new RotatableBlock(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15).nonOpaque()));
 
     public static final Block FACTILITY_LAMP_END_right = registerBlock("facility_lamp_end_right",
-            new Block(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(5.0f, 6.0f).requiresTool()));
+            new RotatableBlock(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15).nonOpaque()));
 
 
 
