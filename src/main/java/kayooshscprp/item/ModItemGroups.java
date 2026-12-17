@@ -25,6 +25,8 @@ public class ModItemGroups {
                         entries.add(ModBlocks.FACILITY_LAMP);
                         entries.add(ModBlocks.FACTILITY_LAMP_RIGHT);
                         entries.add(ModBlocks.FACTILITY_LAMP_LEFT);
+                        entries.add(ModBlocks.FACTILITY_LAMP_END_left);
+                        entries.add(ModBlocks.FACTILITY_LAMP_END_right);
                     })
                     .build()
     );
