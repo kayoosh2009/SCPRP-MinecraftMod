@@ -12,7 +12,7 @@ import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 
 public class ModBlocks {
-    //Стена для первого сектора
+    //Блоки
     public static final Block SECTOR1_WALL = registerBlock("sector1_wall",
             new Block(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(5.0f, 6.0f).requiresTool()));
 
@@ -23,8 +23,18 @@ public class ModBlocks {
             new Block(FabricBlockSettings.copyOf(Blocks.STONE).strength(3.0f, 6.0f).requiresTool()));
 
     public static final Block FACILITY_LAMP = registerBlock("facility_lamp",
-            new Block(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15)));
+            new Block(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15).nonOpaque()));
 
+    public static final Block FACTILITY_LAMP_RIGHT = registerBlock("facility_lamp_right",
+            new Block(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15).nonOpaque()));
+
+    public static final Block FACTILITY_LAMP_LEFT = registerBlock("facility_lamp_left",
+            new Block(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15).nonOpaque()));
+
+
+
+
+    //Регистрация блоков
     private static Block registerBlock(String name, Block block) {
         registerBlockItem(name, block);
         return Registry.register(Registries.BLOCK, SCPRPKayooshSMod.id(name), block);
@@ -37,12 +47,5 @@ public class ModBlocks {
 
     public static void registerModBlocks(){
         SCPRPKayooshSMod.LOGGER.info("Registering mod blocks for " + SCPRPKayooshSMod.MOD_ID);
-
-        ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
-            entries.add(SECTOR1_WALL);
-            entries.add(SECTOR1_WALL_BOTTOM);
-            entries.add(SECTOR1_FLOOR_TILE);
-            entries.add(FACILITY_LAMP);
-        });
     }
 }
