@@ -1,4 +1,6 @@
 {
   "block.scprp-kayooshs-mod.sector1_wall": "Sector 1 Wall",
-  "block.scprp-kayooshs-mod.sector1_wall_bottom": "Sector 1 Bottom Wall"
+  "block.scprp-kayooshs-mod.sector1_wall_bottom": "Sector 1 Bottom Wall",
+  "block.scprp-kayooshs-mod.sector1_floor_tile": "Sector 1 Floor Tile",
+  "block.scprp-kayooshs-mod.facility_lamp": "Facility Lamp"
 }

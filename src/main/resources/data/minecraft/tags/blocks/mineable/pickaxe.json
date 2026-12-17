@@ -2,6 +2,8 @@
   "replace": false,
   "values": [
     "scprp-kayooshs-mod:sector1_wall",
-    "scprp-kayooshs-mod:sector1_wall_bottom"
+    "scprp-kayooshs-mod:sector1_wall_bottom",
+    "scprp-kayooshs-mod:sector1_floor_tile",
+    "scprp-kayooshs-mod:facility_lamp"
   ]
 }

@@ -1,4 +1,6 @@
 {
   "block.scprp-kayooshs-mod.sector1_wall": "Стена Сектора 1",
-  "block.scprp-kayooshs-mod.sector1_wall_bottom": "Стена Сектора 1 (Низ)"
+  "block.scprp-kayooshs-mod.sector1_wall_bottom": "Стена Сектора 1 (Низ)",
+  "block.scprp-kayooshs-mod.sector1_floor_tile": "Плитка Сектора 1",
+  "block.scprp-kayooshs-mod.facility_lamp": "Лампа комплекса"
 }
