@@ -43,12 +43,12 @@ public class BenchBlock extends RotatableBlock {
                 }
             }
 
-            // Spawn marker seat (-1.15 to align with cushion)
+            // Spawn standard invisible seat (fully public methods)
             ArmorStandEntity seat = new ArmorStandEntity(world, pos.getX() + 0.5, pos.getY() - 1.15, pos.getZ() + 0.5);
             seat.setInvisible(true);
             seat.setNoGravity(true);
             seat.setInvulnerable(true);
-            seat.setMarker(true); // Removes hitbox completely
+            seat.noClip = true;
             world.spawnEntity(seat);
 
             player.startRiding(seat);
