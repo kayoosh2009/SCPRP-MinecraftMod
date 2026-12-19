@@ -37,6 +37,9 @@ public class ModBlocks {
     public static final Block FACTILITY_LAMP_END_right = registerBlock("facility_lamp_end_right",
             new RotatableBlock(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15).nonOpaque()));
 
+    public static final Block BENCH = registerBlock("bench",
+            new RotatableBlock(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(2.0f).nonOpaque()));
+
 
 
 
