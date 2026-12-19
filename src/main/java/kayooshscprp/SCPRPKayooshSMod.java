@@ -27,6 +27,8 @@ public class SCPRPKayooshSMod implements ModInitializer {
 		LOGGER.info("Hello Fabric world!");
 	}
 
+
+
 	public static Identifier id(String path) {
 		return new Identifier(MOD_ID, path);
 	}
