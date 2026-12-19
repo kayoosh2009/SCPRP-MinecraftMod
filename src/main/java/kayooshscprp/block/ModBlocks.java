@@ -38,7 +38,7 @@ public class ModBlocks {
             new RotatableBlock(FabricBlockSettings.copyOf(Blocks.SEA_LANTERN).strength(1.5f).luminance(state -> 15).nonOpaque()));
 
     public static final Block BENCH = registerBlock("bench",
-            new RotatableBlock(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(2.0f).nonOpaque()));
+            new BenchBlock(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(2.0f).nonOpaque()));
 
 
 
