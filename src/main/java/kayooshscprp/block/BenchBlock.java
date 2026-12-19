@@ -14,6 +14,7 @@ import net.minecraft.util.math.Box;
 import net.minecraft.util.shape.VoxelShape;
 import net.minecraft.world.BlockView;
 import net.minecraft.world.World;
+import net.minecraft.util.math.Direction;
 
 import java.util.List;
 
@@ -43,8 +44,14 @@ public class BenchBlock extends RotatableBlock {
                 }
             }
 
-            // Spawn standard invisible seat (fully public methods)
+            // Lock body rotation to match the chair direction
+            Direction facing = state.get(FACING);
+            float yaw = facing.asRotation();
+
             ArmorStandEntity seat = new ArmorStandEntity(world, pos.getX() + 0.5, pos.getY() - 1.15, pos.getZ() + 0.5);
+            seat.setYaw(yaw);
+            seat.setBodyYaw(yaw);
+            seat.setHeadYaw(yaw);
             seat.setInvisible(true);
             seat.setNoGravity(true);
             seat.setInvulnerable(true);
