@@ -45,7 +45,7 @@ public class BenchBlock extends RotatableBlock {
             }
 
             // 0.0f = default, change to 90.0f or 180.0f if model faces sideways
-            float ROTATION_OFFSET = 0.0f;
+            float ROTATION_OFFSET = 180.0f;
 
             Direction facing = state.get(FACING);
             float yaw = facing.asRotation() + ROTATION_OFFSET;
