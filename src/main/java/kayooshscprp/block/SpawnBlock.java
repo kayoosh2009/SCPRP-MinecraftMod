@@ -8,6 +8,7 @@ import net.minecraft.item.ItemStack;
 import net.minecraft.text.Text;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraft.server.world.ServerWorld;
 
 public class SpawnBlock extends Block {
     public SpawnBlock(Settings settings) {
@@ -17,8 +18,8 @@ public class SpawnBlock extends Block {
     // Automatically writes persistent spawn coordinates to the world file
     @Override
     public void onPlaced(World world, BlockPos pos, BlockState state, LivingEntity placer, ItemStack itemStack) {
-        if (!world.isClient) {
-            world.setSpawnPos(pos.up(), placer.getYaw());
+        if (!world.isClient && world instanceof ServerWorld serverWorld) {
+            serverWorld.setSpawnPos(pos.up(), placer.getYaw());
             if (placer instanceof PlayerEntity player) {
                 player.sendMessage(Text.literal("§a[SCP] Точка спавна игроков установлена!"), false);
             }
