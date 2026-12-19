@@ -44,9 +44,11 @@ public class BenchBlock extends RotatableBlock {
                 }
             }
 
-            // Lock body rotation to match the chair direction
+            // 0.0f = default, change to 90.0f or 180.0f if model faces sideways
+            float ROTATION_OFFSET = 0.0f;
+
             Direction facing = state.get(FACING);
-            float yaw = facing.asRotation();
+            float yaw = facing.asRotation() + ROTATION_OFFSET;
 
             ArmorStandEntity seat = new ArmorStandEntity(world, pos.getX() + 0.5, pos.getY() - 1.15, pos.getZ() + 0.5);
             seat.setYaw(yaw);
@@ -57,6 +59,13 @@ public class BenchBlock extends RotatableBlock {
             seat.setInvulnerable(true);
             seat.noClip = true;
             world.spawnEntity(seat);
+
+            // Snap player's body and look direction straight forward
+            player.setYaw(yaw);
+            player.setPitch(0.0f);
+            player.setHeadYaw(yaw);
+            player.setBodyYaw(yaw);
+            player.startRiding(seat);
 
             player.startRiding(seat);
         }
