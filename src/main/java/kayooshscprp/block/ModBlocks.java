@@ -40,6 +40,9 @@ public class ModBlocks {
     public static final Block BENCH = registerBlock("bench",
             new BenchBlock(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(2.0f).nonOpaque()));
 
+    public static final Block GUEST_SPAWN = registerBlock("guest_spawn",
+            new SpawnBlock(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(2.0f)));
+
 
 
 

@@ -11,6 +11,13 @@ import net.minecraft.util.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
+import net.minecraft.server.network.ServerPlayerEntity;
+import net.minecraft.server.world.ServerWorld;
+import net.minecraft.text.Text;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.world.GameMode;
+
 public class SCPRPKayooshSMod implements ModInitializer {
 	public static final String MOD_ID = "scprp-kayooshs-mod";
 
@@ -21,8 +28,25 @@ public class SCPRPKayooshSMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		ModBlocks.registerModBlocks();
+		// Initialize creative tab and blocks
 		ModItemGroups.registerItemGroups();
+		ModBlocks.registerModBlocks();
+
+		// Handle player spawn and join message
+		ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {
+			ServerPlayerEntity player = handler.getPlayer();
+
+			if (player.interactionManager.getGameMode() == GameMode.SURVIVAL) {
+				ServerWorld world = player.getServerWorld();
+				BlockPos spawn = world.getSpawnPos();
+
+				// Teleport exactly on top of spawn block
+				player.teleport(world, spawn.getX() + 0.5, spawn.getY(), spawn.getZ() + 0.5, world.getSpawnAngle(), 0.0f);
+
+				// Actionbar prompt
+				player.sendMessage(Text.literal("§eНажми §6[E]§e, чтобы открыть меню"), true);
+			}
+		});
 
 		LOGGER.info("Hello Fabric world!");
 	}
