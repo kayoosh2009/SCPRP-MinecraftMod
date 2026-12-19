@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "scprp-kayooshs-mod:block/sector2_wall_bottom"
+  }
+}

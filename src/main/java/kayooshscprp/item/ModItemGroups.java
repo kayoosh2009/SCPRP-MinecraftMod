@@ -29,6 +29,7 @@ public class ModItemGroups {
                         entries.add(ModBlocks.FACTILITY_LAMP_END_right);
                         entries.add(ModBlocks.BENCH);
                         entries.add(ModBlocks.GUEST_SPAWN);
+                        entries.add(ModBlocks.SECTOR2_WALL_BOTTOM);
                     })
                     .build()
     );

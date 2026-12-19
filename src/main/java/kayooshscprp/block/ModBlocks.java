@@ -43,6 +43,9 @@ public class ModBlocks {
     public static final Block GUEST_SPAWN = registerBlock("guest_spawn",
             new SpawnBlock(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(2.0f)));
 
+    public static final Block SECTOR2_WALL_BOTTOM = registerBlock("sector2_wall_bottom",
+            new Block(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(5.0f, 6.0f).requiresTool()));
+
 
 
 
