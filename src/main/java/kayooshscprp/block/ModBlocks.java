@@ -50,7 +50,7 @@ public class ModBlocks {
             new BenchBlock(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(2.0f).nonOpaque()));
 
     public static final Block BOTLE = registerBlock("botle",
-            new BenchBlock(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(2.0f).nonOpaque()));
+            new BotleBlock(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(2.0f).nonOpaque()));
 
 
 

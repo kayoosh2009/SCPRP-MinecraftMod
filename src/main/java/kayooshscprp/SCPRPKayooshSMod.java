@@ -1,6 +1,7 @@
 package kayooshscprp;
 
 import kayooshscprp.item.ModItemGroups;
+import kayooshscprp.sound.ModSounds;
 import net.fabricmc.api.ModInitializer;
 
 import kayooshscprp.block.ModBlocks;
@@ -31,6 +32,7 @@ public class SCPRPKayooshSMod implements ModInitializer {
 		// Initialize creative tab and blocks
 		ModItemGroups.registerItemGroups();
 		ModBlocks.registerModBlocks();
+		ModSounds.registerSounds();
 
 		// Handle player spawn and join message
 		ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {

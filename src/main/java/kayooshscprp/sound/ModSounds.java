@@ -7,7 +7,7 @@ import net.minecraft.sound.SoundEvent;
 import net.minecraft.util.Identifier;
 
 public class ModSounds {
-    public static final SoundEvent BOTTLE_SIT = registerSound("botle");
+    public static final SoundEvent BOTTLE_SIT = registerSound("bottle_sit");
 
     private static SoundEvent registerSound(String name) {
         Identifier id = new Identifier(SCPRPKayooshSMod.MOD_ID, name);
