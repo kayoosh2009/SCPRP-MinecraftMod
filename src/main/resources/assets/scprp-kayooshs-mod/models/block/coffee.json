@@ -2,8 +2,8 @@
 	"format_version": "1.9.0",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "coffee",
-		"particle": "coffee"
+		"0": "scprp-kayooshs-mod:block/coffee",
+		"particle": "scprp-kayooshs-mod:block/coffee"
 	},
 	"elements": [
 		{
