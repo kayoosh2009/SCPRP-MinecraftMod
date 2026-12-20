@@ -49,6 +49,9 @@ public class ModBlocks {
     public static final Block COFFEE = registerBlock("coffee",
             new BenchBlock(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(2.0f).nonOpaque()));
 
+    public static final Block BOTLE = registerBlock("botle",
+            new BenchBlock(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).strength(2.0f).nonOpaque()));
+
 
 
     //Регистрация блоков

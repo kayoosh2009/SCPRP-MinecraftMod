@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "scprp-kayooshs-mod:block/botle" },
+    "facing=east":  { "model": "scprp-kayooshs-mod:block/botle", "y": 90 },
+    "facing=south": { "model": "scprp-kayooshs-mod:block/botle", "y": 180 },
+    "facing=west":  { "model": "scprp-kayooshs-mod:block/botle", "y": 270 }
+  }
+}

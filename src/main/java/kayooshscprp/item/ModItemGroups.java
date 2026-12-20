@@ -31,6 +31,7 @@ public class ModItemGroups {
                         entries.add(ModBlocks.GUEST_SPAWN);
                         entries.add(ModBlocks.SECTOR2_WALL_BOTTOM);
                         entries.add(ModBlocks.COFFEE);
+                        entries.add(ModBlocks.BOTLE);
                     })
                     .build()
     );
