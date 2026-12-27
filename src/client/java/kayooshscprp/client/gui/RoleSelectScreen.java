@@ -4,8 +4,10 @@ import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.text.Text;
+import net.minecraft.util.Identifier;
 
 public class RoleSelectScreen extends Screen {
+    private static final Identifier TABLET_TEXTURE = new Identifier("scprp-kayooshs-mod", "textures/gui/tablet.png");
 
     public RoleSelectScreen() {
         super(Text.literal("SCP: Выбор Роли"));
@@ -13,29 +15,20 @@ public class RoleSelectScreen extends Screen {
 
     @Override
     protected void init() {
-        int centerX = this.width / 2;
-        int centerY = this.height / 2;
-
-        // Button 1: MTF Epsilon-11
-        this.addDrawableChild(ButtonWidget.builder(Text.literal("§9МОГ Эпсилон-11"), button -> {
-            this.client.player.sendMessage(Text.literal("§9[Фонд] Вы выбрали роль: МОГ Эпсилон-11!"), false);
-            this.close();
-        }).dimensions(centerX - 100, centerY - 25, 200, 20).build());
-
-        // Button 2: Class D Personnel
-        this.addDrawableChild(ButtonWidget.builder(Text.literal("§6Персонал Класса D"), button -> {
-            this.client.player.sendMessage(Text.literal("§6[Фонд] Вы выбрали роль: Класс-D!"), false);
-            this.close();
-        }).dimensions(centerX - 100, centerY + 5, 200, 20).build());
+        // Buttons will go here later
     }
 
     @Override
     public void render(DrawContext context, int mouseX, int mouseY, float delta) {
-        // Darkened semi-transparent tactical background
         this.renderBackground(context);
 
-        // Header Title
-        context.drawCenteredTextWithShadow(this.textRenderer, "§c§l[ СИСТЕМА ДОСТУПА ФОНДА SCP ]", this.width / 2, this.height / 2 - 50, 0xFFFFFF);
+        // Center horizontal tablet on monitor (proportional size: 300x175)
+        int tabletWidth = 300;
+        int tabletHeight = 175;
+        int x = (this.width - tabletWidth) / 2;
+        int y = (this.height - tabletHeight) / 2;
+
+        context.drawTexture(TABLET_TEXTURE, x, y, 0, 0, tabletWidth, tabletHeight, 512, 300);
 
         super.render(context, mouseX, mouseY, delta);
     }
