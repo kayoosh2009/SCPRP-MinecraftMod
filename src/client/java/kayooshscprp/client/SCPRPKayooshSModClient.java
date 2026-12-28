@@ -24,8 +24,10 @@ public class SCPRPKayooshSModClient implements ClientModInitializer {
 		// Hook our custom tactical HUD into the render loop
 		HudRenderCallback.EVENT.register(new ScpHudOverlay());
 
-		// Open tablet on 'M' key press
+		// Open tablet on 'M' key press & update tactical lean
 		ClientTickEvents.START_CLIENT_TICK.register(client -> {
+			kayooshscprp.client.lean.LeanHandler.update();
+
 			while (openTabletKey.wasPressed()) {
 				if (client.player != null && client.currentScreen == null) {
 					client.setScreen(new RoleSelectScreen());
