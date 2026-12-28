@@ -22,9 +22,9 @@ public class RoleSelectScreen extends Screen {
     public void render(DrawContext context, int mouseX, int mouseY, float delta) {
         this.renderBackground(context);
 
-        // Full uncropped scaled tablet (takes entire 512x300 texture)
-        int tabletWidth = 360;
-        int tabletHeight = 210;
+        // Full uncropped scaled tablet (large tactical view)
+        int tabletWidth = 420;
+        int tabletHeight = 246;
         int x = (this.width - tabletWidth) / 2;
         int y = (this.height - tabletHeight) / 2;
 
