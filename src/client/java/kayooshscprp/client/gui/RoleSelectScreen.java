@@ -22,13 +22,13 @@ public class RoleSelectScreen extends Screen {
     public void render(DrawContext context, int mouseX, int mouseY, float delta) {
         this.renderBackground(context);
 
-        // Center horizontal tablet on monitor (proportional size: 300x175)
-        int tabletWidth = 300;
-        int tabletHeight = 175;
+        // Full uncropped scaled tablet (takes entire 512x300 texture)
+        int tabletWidth = 360;
+        int tabletHeight = 210;
         int x = (this.width - tabletWidth) / 2;
         int y = (this.height - tabletHeight) / 2;
 
-        context.drawTexture(TABLET_TEXTURE, x, y, 0, 0, tabletWidth, tabletHeight, 512, 300);
+        context.drawTexture(TABLET_TEXTURE, x, y, tabletWidth, tabletHeight, 0.0f, 0.0f, 512, 300, 512, 300);
 
         super.render(context, mouseX, mouseY, delta);
     }
