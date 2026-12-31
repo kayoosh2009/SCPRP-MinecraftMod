@@ -5,7 +5,8 @@
 	"client": [
 		"ExampleClientMixin",
 		"InGameHudMixin",
-		"CameraMixin"
+		"CameraMixin",
+		"GameRendererMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
