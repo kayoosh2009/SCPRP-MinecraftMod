@@ -19,13 +19,12 @@ public abstract class CameraMixin {
 
     @Inject(method = "update", at = @At("TAIL"))
     private void applyTacticalLean(BlockView area, Entity focusedEntity, boolean thirdPerson, boolean inverseView, float tickDelta, CallbackInfo ci) {
+        if (thirdPerson) return; // наклон только от первого лица
+
         float lean = LeanHandler.getLean(tickDelta);
         if (Math.abs(lean) > 0.001f) {
-            // Shift camera horizontally to peek around walls
-            this.moveBy(lean * 0.4, 0.0, 0.0);
-
-            // Roll camera (12 degrees tilt)
-            this.rotation.rotateZ((float) Math.toRadians(-lean * 12.0f));
+            // Сдвигаем камеру вбок по оси Z (если стороны перепутаны, добавь минус перед lean)
+            this.moveBy(0.0, 0.0, lean * 0.4);
         }
     }
 }
